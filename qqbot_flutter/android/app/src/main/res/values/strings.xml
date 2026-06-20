@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="qq_accessibility_reply_service_description">用于在 QQ 通知没有快捷回复按钮时，打开 QQ 聊天窗口并尝试自动填入和发送 AI 回复。</string>
+</resources>

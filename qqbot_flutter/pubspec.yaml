@@ -1,0 +1,36 @@
+name: qqbot_flutter
+description: QQ Bot Framework with AI integration (Cloud API + Local GGUF)
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+  flutter: ">=3.19.0"
+
+dependencies:
+  # UI & Navigation
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^2.5.0
+
+  # Network
+  web_socket_channel: ^2.4.0
+  http: ^1.2.0
+  dio: ^5.4.0
+
+  # Local Storage
+  path_provider: ^2.1.2
+
+  # Utils
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Assets
+  assets:
+    - assets/presets/

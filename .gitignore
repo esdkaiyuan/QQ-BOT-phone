@@ -1,0 +1,42 @@
+# Flutter / Dart
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/build/
+**/.packages
+
+# Android / iOS generated files
+**/android/.gradle/
+**/android/app/build/
+**/ios/Pods/
+**/ios/.symlinks/
+**/ios/Flutter/Flutter.framework
+**/ios/Flutter/Flutter.podspec
+
+# IDE / system
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Models and large artifacts
+*.gguf
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.onnx
+*.apk
+*.aab
+*.hprof
+
+# Local reports / render scratch
+**/report_render/
+**/*_render/
+
+# Secrets
+*.env
+*.keystore
+key.properties
+local.properties
